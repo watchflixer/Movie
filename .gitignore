@@ -1,0 +1,7 @@
+data/*.db
+data/*.db-wal
+data/*.db-shm
+media/*
+!media/README.md
+__pycache__/
+*.pyc
